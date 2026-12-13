@@ -2,7 +2,9 @@
 
 **Cull and edit photos in Lightroom Classic with a game controller.**
 
-GameRoom lets you sit back from the keyboard and work through a shoot with a controller in your hands. Flag and rate photos, make Develop module edits with the thumbsticks, while Lightroom stays front and centre. A small heads-up display (HUD) floats over Lightroom and shows which control you're on and its value, without ever taking focus away from your photo.
+GameRoom lets you sit back from the keyboard and edit with a controller in your hands. 
+
+Flag and rate photos, make Develop module edits with the thumbsticks, while Lightroom stays front and centre. A small heads-up display (HUD) floats over Lightroom and shows which control you're on and its value, without ever taking focus away from your photo.
 
 GameRoom is a small menu-bar app for your Mac. It installs a companion plugin into Lightroom Classic, and the two work together to translate game controller inputs into photo edits.
 
@@ -110,4 +112,4 @@ GameRoom runs entirely on your Mac. It talks to Lightroom over a local connectio
 
 ---
 
-GameRoom is made by [Offhand](https://byoffhand.com). Adobe and Lightroom are trademarks of Adobe Inc. GameRoom isn't affiliated with or endorsed by Adobe.
+GameRoom is made by [offhand](https://byoffhand.com). Adobe and Lightroom are trademarks of Adobe Inc. GameRoom isn't affiliated with or endorsed by Adobe.
