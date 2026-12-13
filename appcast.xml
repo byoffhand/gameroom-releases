@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>GameRoom</title>
+    <item>
+      <title>GameRoom 0.1.0-beta.1</title>
+      <pubDate>Sun, 13 Dec 2026 20:13:23 +0000</pubDate>
+      <sparkle:version>175</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[The first GameRoom beta: cull and edit in Lightroom Classic with a game controller, from the couch or the desk.
+
+**Workflows**
+- **Cull** in Library: picks, star ratings, colour labels, Grid / Loupe and zoom. Also works inside Lightroom's Import dialog, to include or exclude photos before they're imported.
+- **Adjust** in Develop: Basic, Tone Curve (parametric), Color Mixer, Color Grading and Effects.
+- **Crop**: aspect ratios, scale, position and angle.
+
+**Controls**
+- Both sticks drive the active control: left is coarse, right is fine. On a Color Grading wheel, the left stick moves the puck and the right sets Luminance.
+- Triggers step through sliders, bumpers through sections. **View** opens the workflow switcher; hold **View** for a map of every button.
+- Each stick move is a single undo step. B undoes, X redoes.
+
+**HUD and Settings**
+- A floating HUD shows the active control and its value without taking focus from Lightroom.
+- Tune stick dead zones, response curve and per-control speed live. Reassign A, B, X, Y and the D-pad per workflow, with an optional hold action. Hide workflows, panels or sections you don't use.
+
+**Getting started**
+- Needs macOS 14 or later and Lightroom Classic 15 or 16 (13 and 14 may work). Tested with Xbox controllers.
+- Open GameRoom, then follow the **Setup Assistant**: it installs the Lightroom plugin and asks for Accessibility access.
+- **Check for Updates…** in the menu bar finds new betas.
+
+**Found a problem?** Choose **Copy Diagnostics** from the menu bar and paste it into your report.]]></description>
+      <enclosure url="https://github.com/byoffhand/gameroom-releases/releases/download/v0.1.0-beta.1/GameRoom-0.1.0-beta.1.dmg" sparkle:edSignature="LCyLrwzJrLuXlr86U2fV0Nv0O4ZnTsjzICIfYxN3SdgcPxel6azBBO2ZaYD7nG31RiipZPgzKQTu6FG61gDWDg==" length="4545921" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
