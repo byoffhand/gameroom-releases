@@ -3,34 +3,35 @@
   <channel>
     <title>GameRoom</title>
     <item>
-      <title>GameRoom 0.1.0-beta.1</title>
-      <pubDate>Sun, 13 Dec 2026 20:13:23 +0000</pubDate>
-      <sparkle:version>175</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.1</sparkle:shortVersionString>
+      <title>GameRoom 0.1.0-beta.2</title>
+      <pubDate>Wed, 16 Dec 2026 03:58:16 +0000</pubDate>
+      <sparkle:version>207</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown"><![CDATA[The first GameRoom beta: cull and edit in Lightroom Classic with a game controller, from the couch or the desk.
+      <description sparkle:format="markdown"><![CDATA[A big one: improved PlayStation support, a new Presets workflow, and quicker ways to move through panels, sections and preset folders.
 
-**Workflows**
-- **Cull** in Library: picks, star ratings, colour labels, Grid / Loupe and zoom. Also works inside Lightroom's Import dialog, to include or exclude photos before they're imported.
-- **Adjust** in Develop: Basic, Tone Curve (parametric), Color Mixer, Color Grading and Effects.
-- **Crop**: aspect ratios, scale, position and angle.
+**New: Presets**
+- Browse Lightroom's develop presets from the controller without changing the photo. Bumpers jump between folders (Favourites, Recent, then your folders), triggers step through presets.
+- The **A button** (Xbox) or **X button** (PS) applies the selected preset. Both thumbsticks can then adjust its Amount (0–200); clicking either thumbstick resets the Amount to 100.
+- Pick a folder straight from the menu bar with **Presets Folder**.
 
-**Controls**
-- Both sticks drive the active control: left is coarse, right is fine. On a Color Grading wheel, the left stick moves the puck and the right sets Luminance.
-- Triggers step through sliders, bumpers through sections. **View** opens the workflow switcher; hold **View** for a map of every button.
-- Each stick move is a single undo step. B undoes, X redoes.
+**Changed: two switchers**
+- **View** (Xbox) or **Create** (PS) opens the **workflow switcher** (Cull, Presets, Adjust, Crop). **Menu** (Xbox) or **Options** (PS) opens a more granular **control switcher** for the workflow you're in: panels and sections in Adjust, folders and presets in Presets.
+- Press the same button again to close it, or the other one to swap.
+- Hold either View/Create or Menu/Options to see the controller map.
+- Holding LB or RB (L1 or R1) no longer opens a list.
 
-**HUD and Settings**
-- A floating HUD shows the active control and its value without taking focus from Lightroom.
-- Tune stick dead zones, response curve and per-control speed live. Reassign A, B, X, Y and the D-pad per workflow, with an optional hold action. Hide workflows, panels or sections you don't use.
+**Changed: trigger behaviour in the Basic and Effects panels**
+- In the Develop > Basic and Develop > Effects panels, the triggers now step through every slider in the panel, crossing between multiple sections (for example, from White Balance into Tone, or from Vignette into Grain). The bumpers still jump between sections.
+- Prefer it the other way round? **Settings > Buttons** can swap triggers and bumpers.
 
-**Getting started**
-- Needs macOS 14 or later and Lightroom Classic 15 or 16 (13 and 14 may work). Tested with Xbox controllers.
-- Open GameRoom, then follow the **Setup Assistant**: it installs the Lightroom plugin and asks for Accessibility access.
-- **Check for Updates…** in the menu bar finds new betas.
-
-**Found a problem?** Choose **Copy Diagnostics** from the menu bar and paste it into your report.]]></description>
-      <enclosure url="https://github.com/byoffhand/gameroom-releases/releases/download/v0.1.0-beta.1/GameRoom-0.1.0-beta.1.dmg" sparkle:edSignature="LCyLrwzJrLuXlr86U2fV0Nv0O4ZnTsjzICIfYxN3SdgcPxel6azBBO2ZaYD7nG31RiipZPgzKQTu6FG61gDWDg==" length="4545921" type="application/octet-stream"/>
+**Bug fixes & enhancements**
+- The controller test in Setup and Settings draws your pad and lights up what you press, and pauses Lightroom while it's open.
+- Setup now tells you if Lightroom Classic or the plugin is missing, and opens again next time until it's sorted.
+- PlayStation controllers (DualShock 4 and DualSense) now fully supported.
+- Effects sliders move faster by default.
+- View and Menu no longer trigger macOS's screenshot or recording shortcuts.]]></description>
+      <enclosure url="https://github.com/byoffhand/gameroom-releases/releases/download/v0.1.0-beta.2/GameRoom-0.1.0-beta.2.dmg" sparkle:edSignature="Baj32wu+MhI5tKGdNadmDFl+mMlbT9Kt5qE+KnD365ztTZPa/QfKpoXIJYbuU4fuYSKYGlhFBreikDpQHFrCCg==" length="4884690" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
