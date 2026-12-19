@@ -97,7 +97,7 @@ You can close the Setup Assistant at any point. It won't open by itself again un
 ## Reporting a problem
 
 1. Click the controller icon in the menu bar and choose **Copy Diagnostics**. It copies your versions, connection details and recent logs, without photo names.
-2. **[Start an email to me](mailto:andy@byoffhand.com?subject="Something%20broke")**.
+2. **[Start an email to me](mailto:andy@byoffhand.com?subject=Something%20broke)**.
 3. Paste the diagnostic into your email, along with what you did and what you expected to happen.
 
 ---
