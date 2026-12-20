@@ -3,35 +3,28 @@
   <channel>
     <title>GameRoom</title>
     <item>
-      <title>GameRoom 0.1.0-beta.2</title>
-      <pubDate>Wed, 16 Dec 2026 03:58:16 +0000</pubDate>
-      <sparkle:version>207</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.2</sparkle:shortVersionString>
+      <title>GameRoom 0.1.0-beta.3</title>
+      <pubDate>Sun, 20 Dec 2026 01:17:33 +0000</pubDate>
+      <sparkle:version>220</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-beta.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown"><![CDATA[A big one: improved PlayStation support, a new Presets workflow, and quicker ways to move through panels, sections and preset folders.
+      <description sparkle:format="markdown"><![CDATA[Ready for macOS 27.3: Supports the new macOS System & App Protection, bug fixes including keyboard/mouse virtualization and HUD behaviours, and a round of UI polish.
 
-**New: Presets**
-- Browse Lightroom's develop presets from the controller without changing the photo. Bumpers jump between folders (Favourites, Recent, then your folders), triggers step through presets.
-- The **A button** (Xbox) or **X button** (PS) applies the selected preset. Both thumbsticks can then adjust its Amount (0–200); clicking either thumbstick resets the Amount to 100.
-- Pick a folder straight from the menu bar with **Presets Folder**.
+**New: Support for macOS 27.3 System & App Protection**
+- On macOS 27.3 and later, Setup has a new **System control** step that walks you through Privacy & Security > System & App Protection Override. Earlier versions of macOS keep the Accessibility step.
 
-**Changed: two switchers**
-- **View** (Xbox) or **Create** (PS) opens the **workflow switcher** (Cull, Presets, Adjust, Crop). **Menu** (Xbox) or **Options** (PS) opens a more granular **control switcher** for the workflow you're in: panels and sections in Adjust, folders and presets in Presets.
-- Press the same button again to close it, or the other one to swap.
-- Hold either View/Create or Menu/Options to see the controller map.
-- Holding LB or RB (L1 or R1) no longer opens a list.
-
-**Changed: trigger behaviour in the Basic and Effects panels**
-- In the Develop > Basic and Develop > Effects panels, the triggers now step through every slider in the panel, crossing between multiple sections (for example, from White Balance into Tone, or from Vignette into Grain). The bumpers still jump between sections.
-- Prefer it the other way round? **Settings > Buttons** can swap triggers and bumpers.
+**Tuning view**
+- The response curve shows a dot for each thumbstick: the left stick on the coarse curve, the right stick on the fine one.
 
 **Bug fixes & enhancements**
-- The controller test in Setup and Settings draws your pad and lights up what you press, and pauses Lightroom while it's open.
-- Setup now tells you if Lightroom Classic or the plugin is missing, and opens again next time until it's sorted.
-- PlayStation controllers (DualShock 4 and DualSense) now fully supported.
-- Effects sliders move faster by default.
-- View and Menu no longer trigger macOS's screenshot or recording shortcuts.]]></description>
-      <enclosure url="https://github.com/byoffhand/gameroom-releases/releases/download/v0.1.0-beta.2/GameRoom-0.1.0-beta.2.dmg" sparkle:edSignature="Baj32wu+MhI5tKGdNadmDFl+mMlbT9Kt5qE+KnD365ztTZPa/QfKpoXIJYbuU4fuYSKYGlhFBreikDpQHFrCCg==" length="4884690" type="application/octet-stream"/>
+- Slider bars now mark Lightroom’s own default value, including Blending, Vignette Midpoint and Feather, Grain Size and Roughness, the Glow sliders and Preset Amount.
+- The controller map (hold View/Create or Menu/Options) and both switcher views always appear when you call them, even with **Show HUD** turned off
+- The following functions now work reliably on macOS 27:
+    - Panning in the Library’s loupe view
+    - Applying the Paste from Previous shortcut
+    - Include or Exclude in the Import dialogue
+- Repositioning the HUD (click + drag) works again]]></description>
+      <enclosure url="https://github.com/byoffhand/gameroom-releases/releases/download/v0.1.0-beta.3/GameRoom-0.1.0-beta.3.dmg" sparkle:edSignature="W5Ik9Aa17MQ1II3gaC47IgfqrrkmYtHAmfVdOQ5HMr5Tin1TatTE1oDpPVBAr1/VwKOhdMD3LfsGKPrp4Z4SBA==" length="6052848" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
